@@ -1,0 +1,3 @@
+请完整解压发行包，先阅读 README.md。经我授权后，在目标 Windows 用户会话执行 install.ps1 -Portable，仅写入解压目录下的 portable；不要猜测或改动已有的技能安装。对安装返回的 executable 运行 doctor、help，并报告版本、interactiveDesktop 和 check-row / mark-row / click-row 是否在命令清单中。若宿主不能自动发现技能，直接读取安装目录里的 SKILL.md，按参数数组调用 CLI 即可。
+
+本次试用到此为止：不要列出窗口、截图、切换焦点、操作浏览器或发送输入。需要实机演示时再让我指定窗口和授权范围；缺少 Windows 桌面或宿主无法运行本地进程时，如实说明。
